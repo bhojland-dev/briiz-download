@@ -8,7 +8,7 @@
 
 <p align="center"><img src="docs/briiz.png" alt="Briiz"></p>
 
-<p align="center">🔊&nbsp;&nbsp;<b>Hear Briiz:</b> all 10 presets in 31 seconds</p>
+<p align="center">🔊&nbsp;&nbsp;<b>Hear Briiz:</b> all 10 presets in 31 seconds. Press play and turn the sound on in the player.</p>
 
 https://github.com/user-attachments/assets/670d1d92-99cf-494d-a25f-bcfe44fa487f
 

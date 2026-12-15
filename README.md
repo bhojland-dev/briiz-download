@@ -6,9 +6,11 @@
 
 <p align="center"><a href="https://github.com/bhojland-dev/briiz-download/releases/latest/download/Briiz-Installer.pkg"><b>⬇&nbsp;&nbsp;Download Briiz for Mac</b></a></p>
 
-<p align="center"><a href="https://github.com/bhojland-dev/briiz-download/raw/main/docs/briiz-demo.mp4">🔊&nbsp;&nbsp;Listen to Briiz</a><br><sub>A 31-second video of all 10 presets (MP4, 1.8 MB). It downloads, then plays when you open it.</sub></p>
-
 <p align="center"><img src="docs/briiz.png" alt="Briiz"></p>
+
+<p align="center">🔊&nbsp;&nbsp;<b>Hear Briiz:</b> all 10 presets in 31 seconds</p>
+
+https://github.com/user-attachments/assets/670d1d92-99cf-494d-a25f-bcfe44fa487f
 
 Runs on macOS 11 or later, on both Apple Silicon and Intel Macs. [Earlier versions](https://github.com/bhojland-dev/briiz-download/releases).
 

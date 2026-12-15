@@ -31,4 +31,6 @@ Runs on macOS 11 or later, on both Apple Silicon and Intel Macs. [Earlier versio
 
 **Logic Pro doesn't find it?** Open *Logic Pro → Settings → Plug-in Manager* and click *Reset & Rescan Selection*.
 
+**Your own presets:** click the preset name in Briiz and choose **Save As…**. Your presets are listed under **User** in the same menu, where you can also rename and delete them. They are saved in `~/Library/Audio/Presets/Briiz` (in Finder: **Go → Go to Folder…**). Copy that folder to keep them or to move them to another Mac.
+
 **Uninstall:** delete the three files above.
